@@ -3,50 +3,60 @@
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
     "test":  true,
-    "updated":  "2026-12-19T08:52:23-08:00",
+    "updated":  "2026-12-19T09:14:35-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
                        "items":  [
                                      {
+                                         "id":  "AC-01",
                                          "name":  "Portable AC unit 1",
                                          "state":  "out",
                                          "back":  "2026-12-19"
                                      },
                                      {
+                                         "id":  "AC-02",
                                          "name":  "Portable AC unit 2",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "AC-03",
                                          "name":  "Portable AC unit 3",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "AC-04",
                                          "name":  "Portable AC unit 4",
                                          "state":  "out",
                                          "back":  "2026-12-20"
                                      },
                                      {
+                                         "id":  "AC-05",
                                          "name":  "Portable AC unit 5",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "AC-06",
                                          "name":  "Portable AC unit 6",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "AC-07",
                                          "name":  "Portable AC unit 7",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "AC-08",
                                          "name":  "Portable AC unit 8",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "AC-09",
                                          "name":  "Portable AC unit 9",
                                          "state":  "unavailable"
                                      },
                                      {
+                                         "id":  "AC-10",
                                          "name":  "Portable AC unit 10",
                                          "state":  "available"
                                      }
@@ -56,17 +66,20 @@
                        "name":  "Carpet cleaners",
                        "items":  [
                                      {
+                                         "id":  "CC-01",
                                          "name":  "Carpet cleaner 1",
                                          "state":  "out",
                                          "back":  "2026-12-20"
                                      },
                                      {
+                                         "id":  "CC-02",
                                          "name":  "Carpet cleaner 2",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "CC-03",
                                          "name":  "Carpet cleaner 3",
-                                         "state":  "available"
+                                         "state":  "held"
                                      }
                                  ]
                    },
@@ -74,52 +87,64 @@
                        "name":  "Misc tools",
                        "items":  [
                                      {
+                                         "id":  "T-01",
                                          "name":  "Cordless drill set",
                                          "state":  "out",
                                          "back":  "2026-12-22"
                                      },
                                      {
+                                         "id":  "T-02",
                                          "name":  "Hammer and screwdriver kit",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "T-03",
                                          "name":  "Socket set",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "T-04",
                                          "name":  "Step ladder (6 ft)",
                                          "state":  "out",
                                          "back":  "2026-12-20"
                                      },
                                      {
+                                         "id":  "T-05",
                                          "name":  "Tape measure and level",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "T-06",
                                          "name":  "Stud finder",
-                                         "state":  "available"
+                                         "state":  "held"
                                      },
                                      {
+                                         "id":  "T-07",
                                          "name":  "Hand truck",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "T-08",
                                          "name":  "Extension cord (25 ft)",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "T-09",
                                          "name":  "Iron and ironing board",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "T-10",
                                          "name":  "Box fan",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "T-11",
                                          "name":  "Plunger and drain snake",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "T-12",
                                          "name":  "Furniture sliders",
                                          "state":  "available"
                                      }
@@ -129,36 +154,44 @@
                        "name":  "Vacuums",
                        "items":  [
                                      {
+                                         "id":  "V-01",
                                          "name":  "Vacuum 1",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "V-02",
                                          "name":  "Vacuum 2",
                                          "state":  "out",
                                          "back":  "2026-12-21"
                                      },
                                      {
+                                         "id":  "V-03",
                                          "name":  "Vacuum 3",
-                                         "state":  "available"
+                                         "state":  "held"
                                      },
                                      {
+                                         "id":  "V-04",
                                          "name":  "Vacuum 4",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "V-05",
                                          "name":  "Vacuum 5",
                                          "state":  "out",
                                          "back":  "2026-12-18"
                                      },
                                      {
+                                         "id":  "V-06",
                                          "name":  "Vacuum 6",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "V-07",
                                          "name":  "Vacuum 7",
                                          "state":  "available"
                                      },
                                      {
+                                         "id":  "V-08",
                                          "name":  "Vacuum 8",
                                          "state":  "available"
                                      }
