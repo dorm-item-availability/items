@@ -3,7 +3,7 @@
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
     "test":  true,
-    "updated":  "2026-12-18T19:59:28-08:00",
+    "updated":  "2026-12-18T20:26:23-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
@@ -101,7 +101,8 @@
                                      },
                                      {
                                          "name":  "Hand truck",
-                                         "state":  "available"
+                                         "state":  "out",
+                                         "back":  "2026-12-21"
                                      },
                                      {
                                          "name":  "Extension cord (25 ft)",
@@ -113,11 +114,13 @@
                                      },
                                      {
                                          "name":  "Box fan",
-                                         "state":  "available"
+                                         "state":  "out",
+                                         "back":  "2026-12-19"
                                      },
                                      {
                                          "name":  "Plunger and drain snake",
-                                         "state":  "available"
+                                         "state":  "out",
+                                         "back":  "2026-12-18"
                                      },
                                      {
                                          "name":  "Furniture sliders",
@@ -135,7 +138,7 @@
                                      {
                                          "name":  "Vacuum 2",
                                          "state":  "out",
-                                         "back":  "2026-12-20"
+                                         "back":  "2026-12-21"
                                      },
                                      {
                                          "name":  "Vacuum 3",
