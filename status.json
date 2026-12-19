@@ -3,7 +3,7 @@
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
     "test":  true,
-    "updated":  "2026-12-19T08:41:01-08:00",
+    "updated":  "2026-12-19T08:52:23-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
@@ -11,7 +11,7 @@
                                      {
                                          "name":  "Portable AC unit 1",
                                          "state":  "out",
-                                         "back":  "2026-12-18"
+                                         "back":  "2026-12-19"
                                      },
                                      {
                                          "name":  "Portable AC unit 2",
@@ -24,7 +24,7 @@
                                      {
                                          "name":  "Portable AC unit 4",
                                          "state":  "out",
-                                         "back":  "2026-12-19"
+                                         "back":  "2026-12-20"
                                      },
                                      {
                                          "name":  "Portable AC unit 5",
@@ -58,7 +58,7 @@
                                      {
                                          "name":  "Carpet cleaner 1",
                                          "state":  "out",
-                                         "back":  "2026-12-19"
+                                         "back":  "2026-12-20"
                                      },
                                      {
                                          "name":  "Carpet cleaner 2",
@@ -76,7 +76,7 @@
                                      {
                                          "name":  "Cordless drill set",
                                          "state":  "out",
-                                         "back":  "2026-12-21"
+                                         "back":  "2026-12-22"
                                      },
                                      {
                                          "name":  "Hammer and screwdriver kit",
@@ -89,7 +89,7 @@
                                      {
                                          "name":  "Step ladder (6 ft)",
                                          "state":  "out",
-                                         "back":  "2026-12-19"
+                                         "back":  "2026-12-20"
                                      },
                                      {
                                          "name":  "Tape measure and level",
@@ -148,7 +148,7 @@
                                      {
                                          "name":  "Vacuum 5",
                                          "state":  "out",
-                                         "back":  "2026-12-17"
+                                         "back":  "2026-12-18"
                                      },
                                      {
                                          "name":  "Vacuum 6",
