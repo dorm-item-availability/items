@@ -92,7 +92,7 @@
     if (data.test) { warn.appendChild(el('p', 'Test data: this list is not live yet.', 'note')); }
     var when = new Date(data.updated);
     if (!isNaN(when.getTime())) {
-      document.getElementById('updated').textContent = 'Updated ' + ago(when) + ' (' + dayText(when) + ', ' + two(when.getHours()) + two(when.getMinutes()) + ')';
+      document.getElementById('updated').textContent = 'Updated ' + ago(when) + ' (' + dayText(when) + ', ' + two(when.getHours()) + ':' + two(when.getMinutes()) + ')';
       if (Date.now() - when.getTime() > 72 * 3600000) { warn.appendChild(el('p', 'The office computer has not updated this list for a while, so it may be out of date.', 'note')); }
     }
     var groups = data.groups || [];
