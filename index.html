@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dorm items to borrow</title>
+<style>
+  :root {
+    --page: #F1F5FA; --card: #FFFFFF; --ink: #15243A; --ink2: #536680; --line: #D5DFEC; --head: #16345F;
+    --ok-bg: #E1F3EA; --ok-ink: #0F6145; --out-bg: #FFF0D9; --out-ink: #8A4B07; --off-bg: #E9EDF3; --off-ink: #55647A;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0F1724; --card: #172235; --ink: #E8EEF7; --ink2: #9FB0C8; --line: #2B3A52; --head: #0B1322;
+      --ok-bg: #123D2F; --ok-ink: #8FE0BE; --out-bg: #45300F; --out-ink: #F5C98A; --off-bg: #263246; --off-ink: #A9B6CA;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  header { background: var(--head); color: #fff; padding: 20px 16px 18px; }
+  header h1 { margin: 0; font-size: 1.45rem; line-height: 1.2; }
+  header p { margin: 6px 0 0; color: #C9D6EA; }
+  main { max-width: 720px; margin: 0 auto; padding: 14px 12px 40px; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 4px 2px 12px; color: var(--ink2); font-size: .92rem; }
+  .bar label { display: inline-flex; align-items: center; gap: 7px; color: var(--ink); cursor: pointer; }
+  .bar input { width: 18px; height: 18px; }
+  .note { background: var(--out-bg); color: var(--out-ink); border-radius: 8px; padding: 10px 12px; margin: 0 0 12px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin: 0 0 12px; overflow: hidden; }
+  section h2 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0; padding: 12px 14px; font-size: 1.08rem; border-bottom: 1px solid var(--line); }
+  section h2 span { font-weight: 400; font-size: .9rem; color: var(--ink2); white-space: nowrap; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  li:last-child { border-bottom: 0; }
+  .chip { flex: none; border-radius: 999px; padding: 3px 11px; font-size: .86rem; font-weight: 600; white-space: nowrap; }
+  .available { background: var(--ok-bg); color: var(--ok-ink); }
+  .out { background: var(--out-bg); color: var(--out-ink); }
+  .unavailable { background: var(--off-bg); color: var(--off-ink); }
+  .empty { padding: 12px 14px; color: var(--ink2); }
+  footer { color: var(--ink2); font-size: .88rem; margin: 18px 2px 0; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1 id="title">Dorm items to borrow</h1><p id="note"></p></div></header>
+<main>
+  <div id="warn"></div>
+  <div class="bar">
+    <span id="updated">Loading the list.</span>
+    <label><input type="checkbox" id="only"> Show only what is available</label>
+  </div>
+  <div id="list"></div>
+  <footer id="foot"></footer>
+</main>
+<script>
+(function () {
+  var data = null;
+  var days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function el(tag, text, cls) { var e = document.createElement(tag); if (text) { e.textContent = text; } if (cls) { e.className = cls; } return e; }
+  function dayText(d) { return days[d.getDay()] + ' ' + d.getDate() + ' ' + months[d.getMonth()]; }
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function ago(d) {
+    var mins = Math.round((Date.now() - d.getTime()) / 60000);
+    if (mins < 2) { return 'just now'; }
+    if (mins < 60) { return mins + ' minutes ago'; }
+    var hours = Math.round(mins / 60);
+    if (hours < 48) { return hours === 1 ? '1 hour ago' : hours + ' hours ago'; }
+    return Math.round(hours / 24) + ' days ago';
+  }
+  function chip(item) {
+    if (item.state === 'available') { return el('span', 'Available', 'chip available'); }
+    if (item.state === 'unavailable') { return el('span', 'Not available', 'chip unavailable'); }
+    var text = 'Out';
+    if (item.back) {
+      var p = item.back.split('-'), back = new Date(+p[0], +p[1] - 1, +p[2]), today = new Date();
+      today.setHours(0, 0, 0, 0);
+      if (back >= today) { text = 'Out, due back ' + dayText(back); }
+    }
+    return el('span', text, 'chip out');
+  }
+  function draw() {
+    if (!data) { return; }
+    var only = document.getElementById('only').checked;
+    var list = document.getElementById('list');
+    list.textContent = '';
+    document.getElementById('title').textContent = data.title || 'Dorm items to borrow';
+    document.title = data.title || 'Dorm items to borrow';
+    document.getElementById('note').textContent = data.note || '';
+    var warn = document.getElementById('warn');
+    warn.textContent = '';
+    if (data.test) { warn.appendChild(el('p', 'Test data: this list is not live yet.', 'note')); }
+    var when = new Date(data.updated);
+    if (!isNaN(when.getTime())) {
+      document.getElementById('updated').textContent = 'Updated ' + ago(when) + ' (' + dayText(when) + ', ' + two(when.getHours()) + two(when.getMinutes()) + ')';
+      if (Date.now() - when.getTime() > 72 * 3600000) { warn.appendChild(el('p', 'The office computer has not updated this list for a while, so it may be out of date.', 'note')); }
+    }
+    var groups = data.groups || [];
+    if (!groups.length) { list.appendChild(el('p', 'Nothing is listed yet.', 'empty')); }
+    groups.forEach(function (g) {
+      var items = g.items || [];
+      var free = items.filter(function (i) { return i.state === 'available'; }).length;
+      var sec = el('section');
+      var h = el('h2', g.name);
+      h.appendChild(el('span', free + ' of ' + items.length + ' available'));
+      sec.appendChild(h);
+      var ul = el('ul'), shown = 0;
+      items.forEach(function (i) {
+        if (only && i.state !== 'available') { return; }
+        var li = el('li');
+        li.appendChild(el('span', i.name));
+        li.appendChild(chip(i));
+        ul.appendChild(li);
+        shown++;
+      });
+      if (shown) { sec.appendChild(ul); } else { sec.appendChild(el('div', 'None available right now.', 'empty')); }
+      list.appendChild(sec);
+    });
+    document.getElementById('foot').textContent = 'This page only shows what the office lends and whether it is in. It refreshes by itself every minute.';
+  }
+  function load() {
+    fetch('status.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) { throw new Error('HTTP ' + r.status); } return r.json(); })
+      .then(function (j) { data = j; draw(); })
+      .catch(function () { if (!data) { document.getElementById('updated').textContent = 'The list could not be loaded. Try again in a minute.'; } });
+  }
+  document.getElementById('only').addEventListener('change', draw);
+  load();
+  setInterval(load, 60000);
+})();
+</script>
+</body>
+</html>
