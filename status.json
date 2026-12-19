@@ -1,168 +1,168 @@
 {
-  "title": "Dorm items to borrow",
-  "note": "Ask at the Dorm Management office. Loans are 72 hours.",
-  "loanHours": 72,
-  "test": true,
-  "updated": "2026-12-18T19:58:26-08:00",
-  "groups": [
-    {
-      "name": "AC units",
-      "items": [
-        {
-          "name": "Portable AC unit 1",
-          "state": "out",
-          "back": "2026-12-18"
-        },
-        {
-          "name": "Portable AC unit 2",
-          "state": "available"
-        },
-        {
-          "name": "Portable AC unit 3",
-          "state": "available"
-        },
-        {
-          "name": "Portable AC unit 4",
-          "state": "out",
-          "back": "2026-12-19"
-        },
-        {
-          "name": "Portable AC unit 5",
-          "state": "available"
-        },
-        {
-          "name": "Portable AC unit 6",
-          "state": "available"
-        },
-        {
-          "name": "Portable AC unit 7",
-          "state": "available"
-        },
-        {
-          "name": "Portable AC unit 8",
-          "state": "available"
-        },
-        {
-          "name": "Portable AC unit 9",
-          "state": "unavailable"
-        },
-        {
-          "name": "Portable AC unit 10",
-          "state": "available"
-        }
-      ]
-    },
-    {
-      "name": "Carpet cleaners",
-      "items": [
-        {
-          "name": "Carpet cleaner 1",
-          "state": "out",
-          "back": "2026-12-19"
-        },
-        {
-          "name": "Carpet cleaner 2",
-          "state": "available"
-        },
-        {
-          "name": "Carpet cleaner 3",
-          "state": "available"
-        }
-      ]
-    },
-    {
-      "name": "Misc tools",
-      "items": [
-        {
-          "name": "Cordless drill set",
-          "state": "out",
-          "back": "2026-12-21"
-        },
-        {
-          "name": "Hammer and screwdriver kit",
-          "state": "available"
-        },
-        {
-          "name": "Socket set",
-          "state": "available"
-        },
-        {
-          "name": "Step ladder (6 ft)",
-          "state": "out",
-          "back": "2026-12-19"
-        },
-        {
-          "name": "Tape measure and level",
-          "state": "available"
-        },
-        {
-          "name": "Stud finder",
-          "state": "available"
-        },
-        {
-          "name": "Hand truck",
-          "state": "available"
-        },
-        {
-          "name": "Extension cord (25 ft)",
-          "state": "available"
-        },
-        {
-          "name": "Iron and ironing board",
-          "state": "available"
-        },
-        {
-          "name": "Box fan",
-          "state": "available"
-        },
-        {
-          "name": "Plunger and drain snake",
-          "state": "available"
-        },
-        {
-          "name": "Furniture sliders",
-          "state": "available"
-        }
-      ]
-    },
-    {
-      "name": "Vacuums",
-      "items": [
-        {
-          "name": "Vacuum 1",
-          "state": "available"
-        },
-        {
-          "name": "Vacuum 2",
-          "state": "out",
-          "back": "2026-12-20"
-        },
-        {
-          "name": "Vacuum 3",
-          "state": "available"
-        },
-        {
-          "name": "Vacuum 4",
-          "state": "available"
-        },
-        {
-          "name": "Vacuum 5",
-          "state": "out",
-          "back": "2026-12-17"
-        },
-        {
-          "name": "Vacuum 6",
-          "state": "available"
-        },
-        {
-          "name": "Vacuum 7",
-          "state": "available"
-        },
-        {
-          "name": "Vacuum 8",
-          "state": "available"
-        }
-      ]
-    }
-  ]
+    "title":  "Dorm items to borrow",
+    "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
+    "loanHours":  72,
+    "test":  true,
+    "updated":  "2026-12-18T19:59:28-08:00",
+    "groups":  [
+                   {
+                       "name":  "AC units",
+                       "items":  [
+                                     {
+                                         "name":  "Portable AC unit 1",
+                                         "state":  "out",
+                                         "back":  "2026-12-18"
+                                     },
+                                     {
+                                         "name":  "Portable AC unit 2",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Portable AC unit 3",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Portable AC unit 4",
+                                         "state":  "out",
+                                         "back":  "2026-12-19"
+                                     },
+                                     {
+                                         "name":  "Portable AC unit 5",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Portable AC unit 6",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Portable AC unit 7",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Portable AC unit 8",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Portable AC unit 9",
+                                         "state":  "unavailable"
+                                     },
+                                     {
+                                         "name":  "Portable AC unit 10",
+                                         "state":  "available"
+                                     }
+                                 ]
+                   },
+                   {
+                       "name":  "Carpet cleaners",
+                       "items":  [
+                                     {
+                                         "name":  "Carpet cleaner 1",
+                                         "state":  "out",
+                                         "back":  "2026-12-19"
+                                     },
+                                     {
+                                         "name":  "Carpet cleaner 2",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Carpet cleaner 3",
+                                         "state":  "available"
+                                     }
+                                 ]
+                   },
+                   {
+                       "name":  "Misc tools",
+                       "items":  [
+                                     {
+                                         "name":  "Cordless drill set",
+                                         "state":  "out",
+                                         "back":  "2026-12-21"
+                                     },
+                                     {
+                                         "name":  "Hammer and screwdriver kit",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Socket set",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Step ladder (6 ft)",
+                                         "state":  "out",
+                                         "back":  "2026-12-19"
+                                     },
+                                     {
+                                         "name":  "Tape measure and level",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Stud finder",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Hand truck",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Extension cord (25 ft)",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Iron and ironing board",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Box fan",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Plunger and drain snake",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Furniture sliders",
+                                         "state":  "available"
+                                     }
+                                 ]
+                   },
+                   {
+                       "name":  "Vacuums",
+                       "items":  [
+                                     {
+                                         "name":  "Vacuum 1",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Vacuum 2",
+                                         "state":  "out",
+                                         "back":  "2026-12-20"
+                                     },
+                                     {
+                                         "name":  "Vacuum 3",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Vacuum 4",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Vacuum 5",
+                                         "state":  "out",
+                                         "back":  "2026-12-17"
+                                     },
+                                     {
+                                         "name":  "Vacuum 6",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Vacuum 7",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "name":  "Vacuum 8",
+                                         "state":  "available"
+                                     }
+                                 ]
+                   }
+               ]
 }
