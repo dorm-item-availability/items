@@ -3,7 +3,7 @@
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
     "test":  true,
-    "updated":  "2026-12-20T06:57:52-08:00",
+    "updated":  "2026-12-20T08:17:02-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
@@ -167,7 +167,7 @@
                                      {
                                          "id":  "V-03",
                                          "name":  "Vacuum 3",
-                                         "state":  "held"
+                                         "state":  "available"
                                      },
                                      {
                                          "id":  "V-04",
