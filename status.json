@@ -3,7 +3,7 @@
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
     "test":  true,
-    "updated":  "2026-12-21T08:17:29-08:00",
+    "updated":  "2026-12-22T09:25:29-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
@@ -12,7 +12,7 @@
                                          "id":  "AC-01",
                                          "name":  "Portable AC unit 1",
                                          "state":  "out",
-                                         "back":  "2026-12-19"
+                                         "back":  "2026-12-22"
                                      },
                                      {
                                          "id":  "AC-02",
@@ -28,7 +28,7 @@
                                          "id":  "AC-04",
                                          "name":  "Portable AC unit 4",
                                          "state":  "out",
-                                         "back":  "2026-12-20"
+                                         "back":  "2026-12-23"
                                      },
                                      {
                                          "id":  "AC-05",
@@ -69,7 +69,7 @@
                                          "id":  "CC-01",
                                          "name":  "Carpet cleaner 1",
                                          "state":  "out",
-                                         "back":  "2026-12-20"
+                                         "back":  "2026-12-23"
                                      },
                                      {
                                          "id":  "CC-02",
@@ -79,7 +79,7 @@
                                      {
                                          "id":  "CC-03",
                                          "name":  "Carpet cleaner 3",
-                                         "state":  "available"
+                                         "state":  "held"
                                      }
                                  ]
                    },
@@ -90,7 +90,7 @@
                                          "id":  "T-01",
                                          "name":  "Cordless drill set",
                                          "state":  "out",
-                                         "back":  "2026-12-22"
+                                         "back":  "2026-12-25"
                                      },
                                      {
                                          "id":  "T-02",
@@ -106,7 +106,7 @@
                                          "id":  "T-04",
                                          "name":  "Step ladder (6 ft)",
                                          "state":  "out",
-                                         "back":  "2026-12-20"
+                                         "back":  "2026-12-23"
                                      },
                                      {
                                          "id":  "T-05",
@@ -116,7 +116,7 @@
                                      {
                                          "id":  "T-06",
                                          "name":  "Stud finder",
-                                         "state":  "available"
+                                         "state":  "held"
                                      },
                                      {
                                          "id":  "T-07",
@@ -162,12 +162,12 @@
                                          "id":  "V-02",
                                          "name":  "Vacuum 2",
                                          "state":  "out",
-                                         "back":  "2026-12-21"
+                                         "back":  "2026-12-24"
                                      },
                                      {
                                          "id":  "V-03",
                                          "name":  "Vacuum 3",
-                                         "state":  "available"
+                                         "state":  "held"
                                      },
                                      {
                                          "id":  "V-04",
@@ -178,7 +178,7 @@
                                          "id":  "V-05",
                                          "name":  "Vacuum 5",
                                          "state":  "out",
-                                         "back":  "2026-12-18"
+                                         "back":  "2026-12-21"
                                      },
                                      {
                                          "id":  "V-06",
