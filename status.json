@@ -2,62 +2,41 @@
     "title":  "Dorm items to borrow",
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
-    "test":  true,
-    "updated":  "2026-12-22T09:27:43-08:00",
+    "test":  false,
+    "updated":  "2026-12-22T12:56:05-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
                        "items":  [
                                      {
-                                         "id":  "AC-01",
-                                         "name":  "Portable AC unit 1",
+                                         "id":  "i-2d128e81",
+                                         "name":  "AC unit 01",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-2798d258",
+                                         "name":  "AC unit 08",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-377970c5",
+                                         "name":  "AC unit 11",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-937dbb0c",
+                                         "name":  "AC unit 22",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-9829c450",
+                                         "name":  "AC unit 24",
                                          "state":  "out",
                                          "back":  "2026-12-22"
                                      },
                                      {
-                                         "id":  "AC-02",
-                                         "name":  "Portable AC unit 2",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "AC-03",
-                                         "name":  "Portable AC unit 3",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "AC-04",
-                                         "name":  "Portable AC unit 4",
-                                         "state":  "out",
-                                         "back":  "2026-12-23"
-                                     },
-                                     {
-                                         "id":  "AC-05",
-                                         "name":  "Portable AC unit 5",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "AC-06",
-                                         "name":  "Portable AC unit 6",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "AC-07",
-                                         "name":  "Portable AC unit 7",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "AC-08",
-                                         "name":  "Portable AC unit 8",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "AC-09",
-                                         "name":  "Portable AC unit 9",
-                                         "state":  "unavailable"
-                                     },
-                                     {
-                                         "id":  "AC-10",
-                                         "name":  "Portable AC unit 10",
+                                         "id":  "i-19906851",
+                                         "name":  "AC unit 29",
                                          "state":  "available"
                                      }
                                  ]
@@ -66,20 +45,50 @@
                        "name":  "Carpet cleaners",
                        "items":  [
                                      {
-                                         "id":  "CC-01",
-                                         "name":  "Carpet cleaner 1",
+                                         "id":  "i-874ceacd",
+                                         "name":  "Big Green",
                                          "state":  "out",
-                                         "back":  "2026-12-23"
+                                         "back":  "2026-12-25"
                                      },
                                      {
-                                         "id":  "CC-02",
-                                         "name":  "Carpet cleaner 2",
+                                         "id":  "i-b1e61249",
+                                         "name":  "Handheld carpet cleaner 15 (HHCARP 15)",
                                          "state":  "available"
                                      },
                                      {
-                                         "id":  "CC-03",
-                                         "name":  "Carpet cleaner 3",
-                                         "state":  "held"
+                                         "id":  "i-bd9c6bdb",
+                                         "name":  "Little Green Pro",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-2c2be88f",
+                                         "name":  "Shark carpet cleaner 1",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-d5a97d7f",
+                                         "name":  "Shark carpet cleaner 8",
+                                         "state":  "available"
+                                     }
+                                 ]
+                   },
+                   {
+                       "name":  "Heaters",
+                       "items":  [
+                                     {
+                                         "id":  "i-97214455",
+                                         "name":  "Heater 1 (SPC HT 1)",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-39ec9a49",
+                                         "name":  "Heater 6",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-8cbfcd7e",
+                                         "name":  "Heater 13",
+                                         "state":  "available"
                                      }
                                  ]
                    },
@@ -87,65 +96,18 @@
                        "name":  "Misc tools",
                        "items":  [
                                      {
-                                         "id":  "T-01",
-                                         "name":  "Cordless drill set",
-                                         "state":  "out",
-                                         "back":  "2026-12-25"
-                                     },
-                                     {
-                                         "id":  "T-02",
-                                         "name":  "Hammer and screwdriver kit",
+                                         "id":  "i-bda846fa",
+                                         "name":  "Lasko fan",
                                          "state":  "available"
                                      },
                                      {
-                                         "id":  "T-03",
-                                         "name":  "Socket set",
+                                         "id":  "i-514edfeb",
+                                         "name":  "Mop bucket and broom",
                                          "state":  "available"
                                      },
                                      {
-                                         "id":  "T-04",
-                                         "name":  "Step ladder (6 ft)",
-                                         "state":  "out",
-                                         "back":  "2026-12-23"
-                                     },
-                                     {
-                                         "id":  "T-05",
-                                         "name":  "Tape measure and level",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "T-06",
-                                         "name":  "Stud finder",
-                                         "state":  "held"
-                                     },
-                                     {
-                                         "id":  "T-07",
-                                         "name":  "Hand truck",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "T-08",
-                                         "name":  "Extension cord (25 ft)",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "T-09",
-                                         "name":  "Iron and ironing board",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "T-10",
-                                         "name":  "Box fan",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "T-11",
-                                         "name":  "Plunger and drain snake",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "T-12",
-                                         "name":  "Furniture sliders",
+                                         "id":  "i-c09dfa5e",
+                                         "name":  "Paint and patch kit",
                                          "state":  "available"
                                      }
                                  ]
@@ -154,46 +116,35 @@
                        "name":  "Vacuums",
                        "items":  [
                                      {
-                                         "id":  "V-01",
-                                         "name":  "Vacuum 1",
+                                         "id":  "i-95e69456",
+                                         "name":  "Shark vacuum (blue)",
                                          "state":  "available"
                                      },
                                      {
-                                         "id":  "V-02",
-                                         "name":  "Vacuum 2",
+                                         "id":  "i-31555851",
+                                         "name":  "Shark vacuum A",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-abc8fd32",
+                                         "name":  "Shark vacuum B",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-9ec5bc84",
+                                         "name":  "Vacuum 8G7 (carpet)",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-9ea4124d",
+                                         "name":  "Vacuum 10",
+                                         "state":  "available"
+                                     },
+                                     {
+                                         "id":  "i-dfd7ff69",
+                                         "name":  "Vacuum 2308",
                                          "state":  "out",
-                                         "back":  "2026-12-24"
-                                     },
-                                     {
-                                         "id":  "V-03",
-                                         "name":  "Vacuum 3",
-                                         "state":  "held"
-                                     },
-                                     {
-                                         "id":  "V-04",
-                                         "name":  "Vacuum 4",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "V-05",
-                                         "name":  "Vacuum 5",
-                                         "state":  "out",
-                                         "back":  "2026-12-21"
-                                     },
-                                     {
-                                         "id":  "V-06",
-                                         "name":  "Vacuum 6",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "V-07",
-                                         "name":  "Vacuum 7",
-                                         "state":  "available"
-                                     },
-                                     {
-                                         "id":  "V-08",
-                                         "name":  "Vacuum 8",
-                                         "state":  "available"
+                                         "back":  "2026-12-23"
                                      }
                                  ]
                    }
