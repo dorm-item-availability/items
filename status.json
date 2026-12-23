@@ -3,7 +3,7 @@
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
     "test":  false,
-    "updated":  "2026-12-23T08:13:54-08:00",
+    "updated":  "2026-12-23T09:35:00-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
@@ -11,7 +11,8 @@
                                      {
                                          "id":  "i-2d128e81",
                                          "name":  "AC unit 01",
-                                         "state":  "available"
+                                         "state":  "out",
+                                         "back":  "2026-12-26"
                                      },
                                      {
                                          "id":  "i-2798d258",
@@ -118,7 +119,8 @@
                                      {
                                          "id":  "i-95e69456",
                                          "name":  "Shark vacuum (blue)",
-                                         "state":  "available"
+                                         "state":  "out",
+                                         "back":  "2026-12-26"
                                      },
                                      {
                                          "id":  "i-31555851",
