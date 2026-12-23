@@ -3,7 +3,7 @@
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
     "test":  false,
-    "updated":  "2026-12-23T10:16:40-08:00",
+    "updated":  "2026-12-23T10:20:31-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
@@ -62,7 +62,8 @@
                                      {
                                          "id":  "i-2c2be88f",
                                          "name":  "Shark carpet cleaner 1",
-                                         "state":  "available"
+                                         "state":  "out",
+                                         "back":  "2026-12-26"
                                      },
                                      {
                                          "id":  "i-d5a97d7f",
