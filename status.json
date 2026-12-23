@@ -3,7 +3,7 @@
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
     "test":  false,
-    "updated":  "2026-12-23T10:07:47-08:00",
+    "updated":  "2026-12-23T10:08:13-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
@@ -11,12 +11,14 @@
                                      {
                                          "id":  "i-2d128e81",
                                          "name":  "AC unit 01",
-                                         "state":  "held"
+                                         "state":  "out",
+                                         "back":  "2026-12-26"
                                      },
                                      {
                                          "id":  "i-2798d258",
                                          "name":  "AC unit 08",
-                                         "state":  "held"
+                                         "state":  "out",
+                                         "back":  "2026-12-26"
                                      },
                                      {
                                          "id":  "i-377970c5",
