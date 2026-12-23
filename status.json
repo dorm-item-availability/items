@@ -3,7 +3,7 @@
     "note":  "Ask at the Dorm Management office. Loans are 72 hours.",
     "loanHours":  72,
     "test":  false,
-    "updated":  "2026-12-23T09:51:23-08:00",
+    "updated":  "2026-12-23T10:02:31-08:00",
     "groups":  [
                    {
                        "name":  "AC units",
@@ -11,8 +11,7 @@
                                      {
                                          "id":  "i-2d128e81",
                                          "name":  "AC unit 01",
-                                         "state":  "out",
-                                         "back":  "2026-12-26"
+                                         "state":  "available"
                                      },
                                      {
                                          "id":  "i-2798d258",
@@ -32,8 +31,7 @@
                                      {
                                          "id":  "i-9829c450",
                                          "name":  "AC unit 24",
-                                         "state":  "out",
-                                         "back":  "2026-12-22"
+                                         "state":  "available"
                                      },
                                      {
                                          "id":  "i-19906851",
@@ -48,8 +46,7 @@
                                      {
                                          "id":  "i-874ceacd",
                                          "name":  "Big Green",
-                                         "state":  "out",
-                                         "back":  "2026-12-25"
+                                         "state":  "available"
                                      },
                                      {
                                          "id":  "i-b1e61249",
@@ -64,8 +61,7 @@
                                      {
                                          "id":  "i-2c2be88f",
                                          "name":  "Shark carpet cleaner 1",
-                                         "state":  "out",
-                                         "back":  "2026-12-26"
+                                         "state":  "available"
                                      },
                                      {
                                          "id":  "i-d5a97d7f",
@@ -120,8 +116,7 @@
                                      {
                                          "id":  "i-95e69456",
                                          "name":  "Shark vacuum (blue)",
-                                         "state":  "out",
-                                         "back":  "2026-12-26"
+                                         "state":  "available"
                                      },
                                      {
                                          "id":  "i-31555851",
@@ -146,8 +141,7 @@
                                      {
                                          "id":  "i-dfd7ff69",
                                          "name":  "Vacuum 2308",
-                                         "state":  "out",
-                                         "back":  "2026-12-23"
+                                         "state":  "available"
                                      }
                                  ]
                    }
